@@ -36,3 +36,45 @@ body{
 .menu a:hover{
     color: rgb(236, 236, 28);
 }
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    gap: 50px;
+
+}
+.htexto{
+    width: 50%;
+    margin-bottom: 20px;
+    color: #c9d42c;
+}
+.htexto h2{
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #656ac4;
+
+}
+.htexto p{
+    margin-bottom: 20px;
+    line-height: 1.5;
+    color: #363634;
+
+
+}
+.htexto button{
+    padding: 12px 25px;
+    border: none;
+    background: #6099ac;
+    color: rgb(44, 225, 74);
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+    cursor: pointer;
+
+}
+.himg{
+    width: 1000px;
+    border-radius: 20px;
+}
